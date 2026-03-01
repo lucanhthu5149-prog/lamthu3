@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang chủ</title>
+    <style>
+        :root {
+            --primary: #ff0055; /* Neon Crimson */
+            --secondary: #00d2ff; /* Electric Blue */
+            --bg: #05070a;
+            --card-bg: var(primary);
+            --text: #000000;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Inter', system-ui, sans-serif; 
+            background: var(- --primary); 
+            color: var(--text); 
+            line-height: 1.6;
+        }
+
+        /* Thanh tiến trình Led Crimson - 14% */
+        .progress-container { 
+            width: 100%; height: 4px; background: var(primary); 
+            position: fixed; top: 0; z-index: 9999; 
+        }
+        .progress-bar { 
+            width: 14%; 
+            height: 100%; 
+            background: linear-gradient(to right, var(--primary), var(primary));
+            box-shadow: 0 0 15px var(--primary);
+        }
+
+        header { 
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: var(primary);
+            border-bottom: 1px solid rgba(255, 0, 85, 0.2);
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 { 
+            font-size: clamp(2rem, 7vw, 3.0rem);
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+        }
+
+        /* Navigation Glassmorphism */
+        nav { 
+            background: lightblue;
+            backdrop-filter: blur(15px);
+            position: sticky; top: 4px; z-index: 1000;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        nav ul { max-width: 1300px; margin: 0 auto; list-style: none; display: flex; justify-content: center; flex-wrap: wrap; }
+        nav a { display: block; padding: 18px 20px; text-decoration: none; color: #64748b; font-weight: 700; font-size: 1.0rem; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .active { color: var(--primary) !important; border-bottom: 2px solid var(--primary); }
+
+        main { max-width: 1100px; margin: 50px auto; padding: 0 20px; }
+        
+        .intro-hero { 
+            background: var(--card-bg);
+            padding: 45px; 
+            border-radius: 24px; 
+            border: 1px solid rgba(255, 0, 85, 0.1);
+            margin-bottom: 50px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+        .intro-hero h2 { color: var(--secondary); margin-bottom: 20px; font-size: 1.8rem; }
+        .intro-hero p { font-size: 1.2rem; color: #000000; text-align: justify; }
+
+        /* Category Grid */
+        .nexus-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); 
+            gap: 30px; 
+        }
+        .nexus-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05);
+            transition: 0.4s;
+        }
+        .nexus-card:hover { 
+            transform: translateY(-12px); 
+            border-color: var(--primary);
+            box-shadow: 0 0 30px rgba(255, 0, 85, 0.1);
+        }
+        .nexus-card img { width: 100%; height: 200px; object-fit: cover; filter: brightness(0.7); }
+        .nexus-card-content { padding: 25px; }
+        .nexus-card h3 { color: var(--primary); margin-bottom: 10px; font-size: 1.3rem; }
+        .nexus-card p { font-size: 1.1rem; color: #000000; }
+
+        .usage-guide {
+            margin-top: 50px;
+            padding: 25px;
+            background: rgba(0, 210, 255, 0.05);
+            border-left: 5px solid var(--secondary);
+            border-radius: 0 15px 15px 0;
+            color: #000000;
+            font-weight: 600;
+        }
+
+        footer { 
+            padding: 80px 20px; 
+            text-align: center; 
+            border-top: 1px solid rgba(255,255,255,0.05);
+            color: #000000 
+        }
+    </style>
+</head>
+<body>
+
+<div class="progress-container"><div class="progress-bar"></div></div>
+
+<header>
+    <h1>ĐỊNH HƯỚNG NGHỀ NGHIỆP LIÊN QUAN ĐẾN CNTT</h1>
+    <p><em>Định hướng tương lai trong kỷ nguyên số</em></p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="https://lucanhthu5149-prog.github.io/HuongnghiepCNTT-lucanhthu12a2t/" class="active">TRANG CHỦ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/lamthu2/">DỊCH VỤ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/quantricntt/">QUẢN TRỊ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/phanmemcntt/">PHẦN MỀM</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/chuyendoiso/">CHUYỂN ĐỔI SỐ</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/ungdungcntt/">ỨNG DỤNG CNTT</a></li>
+        <li><a href="https://lucanhthu5149-prog.github.io/lienhe/">LIÊN HỆ</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="intro-hero">
+        <h2>Giới thiệu chung về website</h2>
+        <p>Website được thiết kế như một công cụ hỗ trợ học sinh tìm hiểu và định hướng nghề nghiệp trong lĩnh vực Công nghệ thông tin. Nội dung phản ánh các xu hướng công nghệ nổi bật, giúp người học có cái nhìn rõ ràng hơn về vai trò của CNTT trong xã hội hiện đại.</p>
+    </section>
+
+    <div class="nexus-grid">
+        <div class="nexus-card">
+            <img src="https://itplus-academy.edu.vn/upload/b7ad33828b0773d8f301805541d453df/files/sgshdh/project_manager.jpg" alt="Digital Future">
+            <div class="nexus-card-content">
+                <h3>Nhóm nghề dịch vụ trong ngành CNTT</h3>
+                <p>Nền tảng vận hành thế giới số hiện đại.</p>
+            </div>
+        </div>
+        <div class="nexus-card">
+            <img src="https://biu.edu.vn/wp-content/uploads/2021/06/i6.jpg" alt="Software Engineering">
+            <div class="nexus-card-content">
+                <h3>Nhóm nghề quản trị trong ngành CNTT</h3>
+                <p>Giữ vai trò điều phối và đảm bảo hệ thống vận hành hiệu quả.</p>
+            </div>
+        </div>
+        <div class="nexus-card">
+            <img src="https://ictv.1cdn.vn/longforms/2023/01/10/2022-phan-mem-1-/images/photo2.jpg" alt="Creative Media">
+            <div class="nexus-card-content">
+                <h3>Công nghiệp phần mềm.</h3>
+                <p>Động lực phát triển kinh tế số toàn cầu.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="usage-guide">
+        ⚡ Cách sử dụng: Chọn nội dung cần tìm hiểu thông qua menu chính của website.
+    </div>
+</main>
+
+<footer>
+    DỰ ÁN ĐỊNH HƯỚNG NGHỀ NGHIỆP | LỚP 12A2 - THPT BÌNH PHÚ
+    <br>Người thiết kế hệ thống: Lục Anh Thư
+</footer>
+
+</body>
+</html>
